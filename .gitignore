@@ -1,0 +1,12 @@
+# Video is larger than GitHub's 100 MB limit - download it from Moodle into data/
+data/*.MOV
+data/*.mov
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Word lock files and OS clutter
+~$*
+.DS_Store
+Thumbs.db
