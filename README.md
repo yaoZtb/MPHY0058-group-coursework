@@ -16,4 +16,4 @@ Download it from Moodle and place it at `data/video_of_finger.MOV`.
 ## Team
 | Name | GitHub username |
 |------|-----------------|
-|      |                 |
+|   Yao Zhang   |     yaoZtb            |
