@@ -18,4 +18,6 @@ Download it from Moodle and place it at `data/video_of_finger.MOV`.
 |------|-----------------|
 |   Yao Zhang   |     yaoZtb            |
 |  Shutian Feng |     Estherrrrrr0412   |
-|  Celine Sourty |     Celine-2790  |
+|  Celine Sourty |    Celine-2790  |
+|  Hangyi Li |   Hangyi-Li  |
+|  Yiyun Zheng  | Joyceeoxo  |
